@@ -4,17 +4,24 @@
 
 # Псевдокод
 
-Используя приведенные формулы, алгоритм можно реализовать методом динамического программирования.
+bool fordBellman(s):
 
- for k = 0 to |V|−2
-                                           // вершины нумеруются с единицы
- for v∈V
+    for v∈V
 
-       for (u,v)∈E
+        d[v] = 1
+    d[s] = 0
 
-          d[k + 1][v] = min(d[k + 1][v], d[k][u] + ω(u,v)
-)     // ω(u,v)
- — вес ребра uv
+    for i = 0 to |V|−1
+        for (u,v)∈E
+            if d[v] > d[u] + ω(u,v)
+                d[v] = d[u] + ω(u,v)
+
+    for (u,v)∈E
+        if d[v] > d[u] + ω(u,v)
+
+            return false
+    return true
+
 
 # Сложность 
 
