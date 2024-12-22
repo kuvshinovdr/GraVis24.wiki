@@ -6,7 +6,8 @@
 
 https://onlinegdb.com/RbDV7lnS4
 
-bool fordBellman(s): for v∈V
+bool fordBellman 
+for v∈V
         d[v] = 1
         d[s] = 0
     for i = 0 to |V|−1
