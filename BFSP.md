@@ -4,9 +4,28 @@
 
 # Псевдокод
 
+https://onlinegdb.com/RbDV7lnS4
 
-https://onlinegdb.com/9f1NO73q6
+bool fordBellman(s):
+    for v∈V
 
+        d[v] = 1
+
+    d[s] = 0
+    for i = 0 to |V|−1
+
+        for (u,v)∈E
+
+            if d[v] > d[u] + ω(u,v)
+   
+                d[v] = d[u] + ω(u,v)
+
+    for (u,v)∈E
+
+        if d[v] > d[u] + ω(u,v)
+
+            return false
+    return true
 
 # Сложность 
 
