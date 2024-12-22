@@ -7,6 +7,7 @@
 https://onlinegdb.com/RbDV7lnS4
 
 bool fordBellman 
+
 for v∈V
         d[v] = 1
         d[s] = 0
