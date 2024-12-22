@@ -6,22 +6,27 @@
 
 https://onlinegdb.com/RbDV7lnS4
 
-bool fordBellman 
+bool fordBellman(s):
+    for v∈V
 
-for v∈V
-d[v] = 1
-d[s] = 0
+        d[v] = 1
+
+    d[s] = 0
     for i = 0 to |V|−1
+
         for (u,v)∈E
 
             if d[v] > d[u] + ω(u,v)
+     // ω(u,v)
+ — вес ребра uv
                 d[v] = d[u] + ω(u,v)
+
     for (u,v)∈E
 
         if d[v] > d[u] + ω(u,v)
 
             return false
-    return true  
+    return true
 
 # Сложность 
 
