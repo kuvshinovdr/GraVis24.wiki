@@ -6,15 +6,20 @@
 
 https://onlinegdb.com/RbDV7lnS4
 
-Используя приведенные формулы, алгоритм можно реализовать методом динамического программирования.
+bool fordBellman(s): for v∈V
+        d[v] = 1
+        d[s] = 0
+    for i = 0 to |V|−1
+        for (u,v)∈E
 
- for k = 0 to |V|−2
-                                           
-    for v∈V
+            if d[v] > d[u] + ω(u,v)
+                d[v] = d[u] + ω(u,v)
+    for (u,v)∈E
 
-       for (u,v)∈E
+        if d[v] > d[u] + ω(u,v)
 
-          d[k + 1][v] = min(d[k + 1][v], d[k][u] + ω(u,v))   
+            return false
+    return true  
 
 # Сложность 
 
