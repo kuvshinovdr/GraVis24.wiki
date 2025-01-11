@@ -10,11 +10,8 @@
 #  **2. Написать псевдокод алгоритма:
 ```
 Функция findWeaklyConnectedComponents(G):
-```
 visited = пустое множество
-```
 components = пустой список
-```
 Для каждой вершины v в G:
 ```
     Если v не в visited:
