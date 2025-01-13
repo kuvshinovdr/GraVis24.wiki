@@ -8,7 +8,7 @@
 
 # 2. Псевдокод
 
-`функция GCP(graph1, graph2):
+функция GCP(graph1, graph2):
 
   n1 = количество вершин в graph1
 
@@ -31,7 +31,7 @@
       для каждого соседа v из graph2[j]:
         добавить ребро (current_vertex, (i * n2) + v) в result_graph
 
-  вернуть result_graph`
+  вернуть result_graph
 
 # 3. Оценка сложности
 
